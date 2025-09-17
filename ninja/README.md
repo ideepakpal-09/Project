@@ -1,1 +1,1 @@
-Changes in ninja branch
+Trying fast forward merge
